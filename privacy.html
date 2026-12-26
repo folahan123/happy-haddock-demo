@@ -4,75 +4,46 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy | Happy Haddock</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230e2a33' stroke='%23e0b86e' stroke-width='4'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='32' font-weight='700' fill='%23e0b86e'%3EH%3C/text%3E%3C/svg%3E">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <style>
-    .legal { max-width: 780px; margin: 0 auto; padding: 64px 0 90px; }
-    .legal h1 { font-family: "Playfair Display", serif; font-size: clamp(2.4rem, 5vw, 3.4rem); margin: 0 0 .35em; color: #17343d; }
-    .legal h2 { font-size: 1.05rem; margin: 2em 0 .4em; color: #17343d; }
-    .legal p, .legal li { color: #516164; font-size: .94rem; }
-    .legal a { color: #a17c43; font-weight: 700; }
-    .legal-updated { font-size: .78rem; color: #8b9796; margin-bottom: 2em; }
-    .legal-back { display: inline-block; margin-top: 2.5em; }
+    .legal{max-width:760px;margin:0 auto;padding:80px 0}
+    .legal h1{font-family:"Playfair Display",serif;font-size:3rem;margin-bottom:.4em}
+    .legal h2{font-size:1.1rem;margin-top:2em}
+    .legal p,.legal li{color:#4f5f62;font-size:.95rem}
+    .legal a{color:#a17c43;font-weight:700}
   </style>
 </head>
 <body>
-  <div class="announcement"><span>65 Junction Road, Kirkwall · Orkney</span></div>
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Happy Haddock home">
       <span class="brand-mark" aria-hidden="true">H</span>
-      <span class="brand-text">HAPPY <b>HADDOCK</b><small>FISH • CHIPS • GOOD TIMES</small></span>
+      <span>HAPPY <b>HADDOCK</b><small>FISH • CHIPS • GOOD TIMES</small></span>
     </a>
-    <nav class="nav" aria-label="Primary">
-      <a href="index.html#menu">Menu</a>
-      <a href="index.html#visit">Find Us</a>
-      <a class="nav-cta" href="tel:+441856878857">Call 01856 878857</a>
-    </nav>
   </header>
-
   <main class="section-wrap legal">
     <h1>Privacy Policy</h1>
-    <p class="legal-updated">Last updated: <span id="year"></span></p>
+    <p>Last updated: <span id="year"></span></p>
 
     <h2>Who we are</h2>
     <p>Happy Haddock, 65 Junction Road, Kirkwall, KW15 1AX, United Kingdom. Phone: <a href="tel:+441856878857">01856 878857</a>.</p>
 
-    <h2>Information we collect</h2>
-    <p>When you use our contact form, we collect the details you enter — your name, email address, optional phone number, subject and message — solely so we can reply to your enquiry or discuss an order.</p>
-    <p>Our website does not create customer accounts, process online payments, or run advertising trackers.</p>
+    <h2>What we collect</h2>
+    <p>If you use the contact form, we collect the name, email address, optional phone number and message you provide so we can respond to your enquiry. We do not sell or share this information.</p>
 
-    <h2>How we use your information</h2>
-    <p>We use your contact details only to answer your enquiry, confirm menu availability, or arrange a collection order. We do not sell or rent your personal data.</p>
+    <h2>How we use it</h2>
+    <p>We use contact form submissions solely to reply to your enquiry and, where relevant, to fulfil an order or booking request.</p>
 
-    <h2>Legal basis (UK GDPR)</h2>
-    <p>We process contact form data on the basis of your consent and our legitimate interest in responding to customer enquiries.</p>
-
-    <h2>Third-party services</h2>
-    <p>This site uses Google Fonts (for typography), an embedded Google Map and links to Google Maps and Facebook. When you interact with those services, their own privacy policies apply. Our contact form is processed by a third-party form provider.</p>
-
-    <h2>How long we keep data</h2>
-    <p>Enquiry messages are kept only as long as needed to handle your request and any follow-up, normally no more than 12 months.</p>
+    <h2>Cookies</h2>
+    <p>This website does not set advertising or analytics cookies. See our <a href="cookies.html">Cookie Notice</a> for details.</p>
 
     <h2>Your rights</h2>
-    <p>Under UK GDPR you have the right to access, correct, restrict or request deletion of your personal data. To make a request, call <a href="tel:+441856878857">01856 878857</a> or use our <a href="index.html#contact">contact form</a>.</p>
+    <p>Under UK GDPR you have the right to access, correct or request deletion of your personal data. Contact us on the phone number above to make a request.</p>
 
-    <a class="legal-back" href="index.html">← Back to Happy Haddock</a>
+    <h2>Third parties</h2>
+    <p>Our contact form is processed by a third-party form provider. Google Maps and Facebook links open external services with their own privacy policies.</p>
+
+    <p><a href="index.html">← Back to home</a></p>
   </main>
-
-  <footer class="footer">
-    <div class="footer-bottom">
-      <span>© <span id="year2"></span> Happy Haddock. All rights reserved.</span>
-      <span class="footer-links">
-        <a href="privacy.html">Privacy Policy</a><span>·</span>
-        <a href="cookies.html">Cookie Notice</a>
-      </span>
-    </div>
-  </footer>
-  <script>
-    const y = new Date().getFullYear();
-    document.getElementById("year").textContent = y;
-    document.getElementById("year2").textContent = y;
-  </script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
