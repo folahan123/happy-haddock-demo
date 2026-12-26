@@ -4,37 +4,34 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Happy Haddock | Fish &amp; Chips in Kirkwall, Orkney</title>
-  <meta name="description" content="Happy Haddock — proper fish & chips in Kirkwall, Orkney. Browse the menu, check opening hours, order online or call 01856 878857.">
-  <meta name="theme-color" content="#102b35">
-  <link rel="canonical" href="https://happyhaddock.co.uk/">
+  <meta name="description" content="Happy Haddock — proper fish & chips at 65 Junction Road, Kirkwall, Orkney. Rated 4.3★ from 416 Google reviews. Browse the menu, check live opening hours, build your order slip and call 01856 878857.">
+  <meta name="theme-color" content="#0e2a33">
+  <link rel="canonical" href="https://folahan123.github.io/happy-haddock-demo/">
 
-  <!-- Open Graph / social -->
-  <meta property="og:type" content="restaurant">
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant.restaurant">
   <meta property="og:title" content="Happy Haddock | Proper Fish &amp; Chips in Kirkwall">
-  <meta property="og:description" content="A local takeaway for classic favourites, generous portions and a good bite to eat. 65 Junction Road, Kirkwall.">
-  <meta property="og:image" content="assets/og-image.jpg">
-  <meta property="og:url" content="https://happyhaddock.co.uk/">
+  <meta property="og:description" content="Rated 4.3★ by 416 customers in Kirkwall, Orkney. Classic fish & chips, haggis, burgers and sides. Call 01856 878857.">
+  <meta property="og:url" content="https://folahan123.github.io/happy-haddock-demo/">
   <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Favicon -->
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230e2a33' stroke='%23e0b86e' stroke-width='4'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='32' font-weight='700' fill='%23e0b86e'%3EH%3C/text%3E%3C/svg%3E">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
 
-  <!-- Structured data: Restaurant -->
+  <!-- Restaurant Schema (verified against Google Maps listing) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Restaurant",
     "name": "Happy Haddock",
-    "image": "https://happyhaddock.co.uk/assets/og-image.jpg",
-    "url": "https://happyhaddock.co.uk/",
+    "url": "https://folahan123.github.io/happy-haddock-demo/",
     "telephone": "+441856878857",
     "priceRange": "££",
     "servesCuisine": ["Fish and Chips", "British", "Scottish"],
@@ -48,8 +45,14 @@
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 58.9816,
-      "longitude": -2.9608
+      "latitude": 58.9815,
+      "longitude": -2.9605
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.3",
+      "reviewCount": "416",
+      "bestRating": "5"
     },
     "openingHoursSpecification": [
       {
@@ -77,61 +80,145 @@
         "closes": "21:30"
       }
     ],
-    "menu": "https://happyhaddock.co.uk/#menu",
+    "menu": "https://folahan123.github.io/happy-haddock-demo/#menu",
     "acceptsReservations": "False",
-    "sameAs": ["https://m.facebook.com/TheHappyHaddock/"]
+    "sameAs": [
+      "https://maps.app.goo.gl/R7PkTmNNSYV9wLNB9",
+      "https://m.facebook.com/TheHappyHaddock/"
+    ]
   }
   </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="announcement">A taste of the coast, right here in Kirkwall</div>
+  <div class="announcement">
+    <span class="announcement-dot"></span>
+    <span>65 Junction Road, Kirkwall · Orkney</span>
+    <span class="announcement-sep">•</span>
+    <span>4.3★ from 416 Google reviews</span>
+  </div>
 
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Happy Haddock home">
       <span class="brand-mark" aria-hidden="true">H</span>
-      <span>HAPPY <b>HADDOCK</b><small>FISH • CHIPS • GOOD TIMES</small></span>
+      <span class="brand-text">
+        HAPPY <b>HADDOCK</b>
+        <small>FISH • CHIPS • GOOD TIMES</small>
+      </span>
     </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button>
+
+    <div class="header-right">
+      <span class="status-pill" id="statusPill" aria-live="polite">
+        <span class="status-dot"></span>
+        <span id="statusText">Checking hours…</span>
+      </span>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button>
+    </div>
+
     <nav class="nav" id="nav" aria-label="Primary">
-      <a href="#home">Home</a>
       <a href="#menu">Menu</a>
-      <a href="#story">Our Story</a>
+      <a href="#story">About</a>
       <a href="#reviews">Reviews</a>
       <a href="#visit">Find Us</a>
-      <a class="nav-cta" href="tel:+441856878857">Call to order</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="tel:+441856878857">Call 01856 878857</a>
     </nav>
   </header>
 
   <main id="main">
+    <!-- HERO -->
     <section class="hero" id="home">
-      <div class="hero-image" role="img" aria-label="Freshly prepared fish and chips"></div>
-      <div class="hero-shade"></div>
-      <div class="hero-content">
-        <p class="eyebrow">KIRKWALL • ORKNEY</p>
-        <h1>Proper fish<br><em>&amp; chips.</em></h1>
-        <p class="hero-copy">A local takeaway for classic favourites, generous portions and a good bite to eat.</p>
-        <div class="hero-actions">
-          <a class="button button-gold" href="#menu">Explore the menu <span aria-hidden="true">↗</span></a>
-          <a class="button button-outline" href="tel:+441856878857">Call 01856 878857</a>
-        </div>
-        <div class="hero-note"><span class="dot" aria-hidden="true"></span> Find us at 65 Junction Road, Kirkwall</div>
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-orb orb-1"></div>
+        <div class="hero-orb orb-2"></div>
+        <div class="hero-pattern"></div>
       </div>
-      <div class="hero-stamp" aria-hidden="true"><span>MADE FOR</span><strong>GOOD<br>FOOD</strong><span>GOOD DAYS</span></div>
+      <div class="hero-inner">
+        <div class="hero-copy-col">
+          <p class="eyebrow">KIRKWALL • ORKNEY</p>
+          <h1>Proper fish<br><em>&amp; chips.</em></h1>
+          <p class="hero-lead">
+            A local takeaway for classic favourites, generous portions and a good bite to eat — right on Junction Road.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#menu">Explore the menu <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-outline" href="tel:+441856878857">Call to order · 01856 878857</a>
+          </div>
+          <div class="hero-proof">
+            <div class="proof-stars" aria-label="Rated 4.3 out of 5 stars">★★★★☆ <strong>4.3</strong></div>
+            <span>416 Google reviews</span>
+            <span class="proof-sep">·</span>
+            <span id="heroStatus">Open today</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="plate-card">
+            <div class="plate-art">
+              <svg viewBox="0 0 320 320" class="fish-svg" role="presentation">
+                <defs>
+                  <radialGradient id="plateGrad" cx="50%" cy="45%" r="55%">
+                    <stop offset="0%" stop-color="#f8f4e8"/>
+                    <stop offset="100%" stop-color="#dfd6c0"/>
+                  </radialGradient>
+                  <linearGradient id="batterGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#efc36f"/>
+                    <stop offset="55%" stop-color="#d89d42"/>
+                    <stop offset="100%" stop-color="#b67724"/>
+                  </linearGradient>
+                  <linearGradient id="chipGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#fae29c"/>
+                    <stop offset="100%" stop-color="#e2b856"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="160" cy="160" r="136" fill="url(#plateGrad)" stroke="#c9bea4" stroke-width="4"/>
+                <circle cx="160" cy="160" r="114" fill="none" stroke="#e7dfc9" stroke-width="2"/>
+                <!-- Chips -->
+                <g transform="translate(75,150) rotate(-25)">
+                  <rect x="0" y="0" width="26" height="110" rx="7" fill="url(#chipGrad)" stroke="#c99a38" stroke-width="1.5"/>
+                  <rect x="24" y="-12" width="24" height="120" rx="7" fill="#f3d273" stroke="#c99a38" stroke-width="1.5"/>
+                  <rect x="48" y="6" width="25" height="108" rx="7" fill="url(#chipGrad)" stroke="#c99a38" stroke-width="1.5"/>
+                  <rect x="72" y="-6" width="23" height="116" rx="7" fill="#f6d986" stroke="#c99a38" stroke-width="1.5"/>
+                </g>
+                <!-- Battered fish -->
+                <path d="M95 140 C110 95, 190 85, 225 120 C255 150, 248 205, 210 225 C170 246, 110 235, 92 190 Z" fill="url(#batterGrad)" stroke="#9e6519" stroke-width="2.5"/>
+                <path d="M120 135 C145 112, 190 112, 208 140" fill="none" stroke="#fae29c" stroke-width="5" stroke-linecap="round" opacity=".75"/>
+                <!-- Lemon wedge -->
+                <g transform="translate(208,82) rotate(25)">
+                  <path d="M0 0 A44 44 0 0 1 62 44 L0 44 Z" fill="#f6d84b" stroke="#c9a41f" stroke-width="2"/>
+                  <path d="M6 6 A36 36 0 0 1 54 38 L6 38 Z" fill="#fdf29a"/>
+                </g>
+                <!-- Parsley accents -->
+                <circle cx="102" cy="222" r="8" fill="#4e8f53"/>
+                <circle cx="118" cy="232" r="6" fill="#63a868"/>
+                <circle cx="90" cy="234" r="5" fill="#3d7742"/>
+              </svg>
+              <span class="plate-tag">Freshly fried in Kirkwall</span>
+            </div>
+          </div>
+          <div class="stamp">
+            <span>MADE FOR</span>
+            <strong>GOOD<br>FOOD</strong>
+            <span>GOOD DAYS</span>
+          </div>
+        </div>
+      </div>
     </section>
 
+    <!-- INTRO -->
     <section class="intro section-wrap">
       <div class="intro-kicker">WELCOME TO HAPPY HADDOCK</div>
       <div class="intro-grid">
         <h2>A little taste<br>of <em>Orkney.</em></h2>
         <div>
           <p class="lead">Whether you're stopping by for lunch, picking up dinner or exploring Kirkwall, Happy Haddock offers a menu of familiar takeaway favourites.</p>
-          <p>From fish and chips to haggis, burgers and sides, there's plenty to discover. Browse the menu and get in touch with the team for the latest availability.</p>
+          <p>From classic fish and chips to Scottish favourites like haggis, black pudding, red pudding, burgers and sides — there's plenty to discover. Build your order slip below or call the team directly.</p>
         </div>
       </div>
     </section>
 
+    <!-- MENU -->
     <section class="menu-section" id="menu">
       <div class="section-wrap">
         <div class="section-heading">
@@ -139,44 +226,64 @@
             <p class="eyebrow dark-eyebrow">SOMETHING FOR EVERY APPETITE</p>
             <h2>The <em>menu.</em></h2>
           </div>
-          <p>Explore the dishes and prices below. Please confirm current availability and prices with the restaurant.</p>
+          <p>Tap items to build an order slip you can copy, text, or read out when you call. Please confirm current prices and availability with the shop.</p>
         </div>
 
         <div class="menu-toolbar">
           <label class="search-box">
             <span aria-hidden="true">⌕</span>
-            <input id="menuSearch" type="search" placeholder="Find something tasty..." aria-label="Search menu">
+            <input id="menuSearch" type="search" placeholder="Search fish, haggis, chips, sauces..." aria-label="Search menu">
           </label>
+
           <div class="filter-list" id="filters" role="group" aria-label="Menu categories">
-            <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter active" data-filter="all" aria-pressed="true">All items</button>
             <button class="filter" data-filter="fish" aria-pressed="false">Fish &amp; favourites</button>
             <button class="filter" data-filter="burgers" aria-pressed="false">Burgers &amp; sausages</button>
-            <button class="filter" data-filter="sides" aria-pressed="false">Sides &amp; sauces</button>
+            <button class="filter" data-filter="sides" aria-pressed="false">Chips, sides &amp; sauces</button>
             <button class="filter" data-filter="drinks" aria-pressed="false">Drinks</button>
           </div>
         </div>
 
         <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
 
-        <p class="menu-footnote">Prices and menu items are based on information supplied. Items marked “Confirm price” need checking with the restaurant.</p>
+        <p class="menu-footnote">
+          Menu items and prices reflect supplied listings. Items marked <em>“Confirm price”</em> need checking with the restaurant.
+        </p>
       </div>
     </section>
 
+    <!-- FEATURE BAND -->
     <section class="feature-band">
-      <div class="feature-photo" role="img" aria-label="Fish and chips on a plate"></div>
+      <div class="feature-art" aria-hidden="true">
+        <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice">
+          <rect width="600" height="420" fill="#0d2831"/>
+          <circle cx="450" cy="110" r="160" fill="#143844" opacity=".8"/>
+          <circle cx="120" cy="330" r="190" fill="#12323d" opacity=".85"/>
+          <!-- Waves -->
+          <path d="M0 310 Q75 285 150 310 T300 310 T450 310 T600 310 V420 H0 Z" fill="#163d4a"/>
+          <path d="M0 340 Q75 318 150 340 T300 340 T450 340 T600 340 V420 H0 Z" fill="#1b4857"/>
+          <!-- Stylised harbour lines -->
+          <rect x="80" y="235" width="120" height="8" rx="4" fill="#e0b86e" opacity=".55"/>
+          <rect x="220" y="220" width="180" height="8" rx="4" fill="#e0b86e" opacity=".35"/>
+          <circle cx="380" cy="120" r="42" fill="none" stroke="#e0b86e" stroke-width="2" opacity=".55"/>
+          <text x="380" y="128" text-anchor="middle" fill="#e0b86e" font-family="Georgia,serif" font-size="22" opacity=".8">ORKNEY</text>
+        </svg>
+      </div>
       <div class="feature-copy">
         <p class="eyebrow">A KIRKWALL TAKEAWAY</p>
         <h2>Good food.<br><em>No fuss.</em></h2>
-        <p>Drop in for a quick bite, enjoy a relaxed dine-in visit or get in touch about takeaway options.</p>
+        <p>Drop in for a quick bite, enjoy a relaxed dine-in visit or call ahead about takeaway options. Five minutes from the centre of Kirkwall.</p>
         <a href="#visit" class="text-link">Plan your visit <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
+    <!-- STORY / AMENITIES -->
     <section class="story section-wrap" id="story">
       <div class="story-copy">
         <p class="eyebrow dark-eyebrow">THE HAPPY HADDOCK EXPERIENCE</p>
         <h2>Made for a<br><em>proper break.</em></h2>
-        <p>Happy Haddock is a casual fish and chips takeaway in Kirkwall, with dine-in and takeaway service options. The menu includes classic fish-shop favourites alongside Scottish options such as haggis, black pudding and red pudding.</p>
+        <p>Happy Haddock is a casual fish and chips takeaway in Kirkwall, with dine-in and takeaway options. The menu features classic chip-shop favourites alongside Scottish staples such as haggis, black pudding and red pudding.</p>
+
         <div class="amenities">
           <div><span>01</span><b>Takeaway</b><small>For food on the go</small></div>
           <div><span>02</span><b>Dine-in</b><small>A casual place to eat</small></div>
@@ -184,12 +291,38 @@
           <div><span>04</span><b>Accessible seating</b><small>Wheelchair-accessible seating listed</small></div>
         </div>
       </div>
-      <div class="story-image">
-        <img src="assets/fish-and-chips.jpg" alt="Fish and chips served with lemon" loading="lazy" width="1000" height="667">
-        <span class="image-caption">A classic favourite</span>
+
+      <div class="story-visual">
+        <div class="story-card">
+          <div class="story-card-top">
+            <span class="card-label">LOCAL FAVOURITE</span>
+            <span class="card-badge">Kirkwall</span>
+          </div>
+          <div class="story-fish-wrap" aria-hidden="true">
+            <svg viewBox="0 0 300 200" class="story-svg">
+              <rect width="300" height="200" rx="16" fill="#0f2b35"/>
+              <ellipse cx="150" cy="112" rx="118" ry="64" fill="#173b47" stroke="#e0b86e" stroke-opacity=".35" stroke-width="1.5"/>
+              <path d="M75 110 C90 75, 150 70, 180 92 C202 108, 198 145, 168 160 C135 175, 88 165, 75 130 Z" fill="#d89d42" stroke="#8f5a14" stroke-width="2"/>
+              <path d="M94 108 C112 90, 145 90, 160 108" fill="none" stroke="#fae29c" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+              <g transform="translate(195,85) rotate(18)">
+                <rect x="0" y="0" width="12" height="52" rx="4" fill="#f3d273"/>
+                <rect x="14" y="-4" width="12" height="56" rx="4" fill="#fae29c"/>
+                <rect x="28" y="4" width="12" height="48" rx="4" fill="#e2b856"/>
+              </g>
+              <circle cx="200" cy="155" r="10" fill="#f6d84b"/>
+              <circle cx="90" cy="60" r="4" fill="#e0b86e" opacity=".7"/>
+              <circle cx="230" cy="55" r="3" fill="#e0b86e" opacity=".5"/>
+            </svg>
+          </div>
+          <div class="story-card-foot">
+            <strong>416 Google reviews · 4.3★</strong>
+            <a href="https://maps.app.goo.gl/R7PkTmNNSYV9wLNB9" target="_blank" rel="noopener">See on Google Maps ↗</a>
+          </div>
+        </div>
       </div>
     </section>
 
+    <!-- REVIEWS -->
     <section class="reviews-section" id="reviews">
       <div class="section-wrap">
         <div class="section-heading light-heading">
@@ -197,8 +330,21 @@
             <p class="eyebrow">KIND WORDS</p>
             <h2>What people<br><em>are saying.</em></h2>
           </div>
-          <p>A few positive review highlights. These are excerpts, not independently verified endorsements.</p>
+          <p>Rated <strong>4.3★</strong> across <strong>416 Google reviews</strong>. A few highlights below — excerpts attributed to Google reviewers.</p>
         </div>
+
+        <div class="review-summary">
+          <div class="rating-big">
+            <strong>4.3</strong>
+            <span class="stars" aria-label="4.3 out of 5">★★★★☆</span>
+            <small>416 Google reviews</small>
+          </div>
+          <div class="rating-quote">
+            <p>“A lovely little fish and chip shop. Impeccable service — they even brought us a table and chairs. Delicious haggis, black pudding and generous portions.”</p>
+            <small>Recent Google review highlight</small>
+          </div>
+        </div>
+
         <div class="review-grid">
           <article class="review-card">
             <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
@@ -221,108 +367,56 @@
             <b>Gary Breen</b><small>Google review · 1 year ago</small>
           </article>
         </div>
+
         <p class="review-note">
-          Review excerpts are attributed to Google reviewers. For a live site, confirm permission or link to the original Google listing.
-          <a href="https://www.google.com/maps/search/?api=1&query=Happy+Haddock%2C+65+Junction+Road%2C+Kirkwall+KW15+1AX" target="_blank" rel="noopener">Read reviews on Google ↗</a>
+          Review excerpts are attributed to Google reviewers. Confirm permissions before publishing on a live commercial site.
+          <a href="https://maps.app.goo.gl/R7PkTmNNSYV9wLNB9" target="_blank" rel="noopener">Read all 416 reviews on Google ↗</a>
         </p>
       </div>
     </section>
 
+    <!-- VISIT / HOURS -->
     <section class="visit-section section-wrap" id="visit">
       <div class="visit-heading">
         <p class="eyebrow dark-eyebrow">COME AND FIND US</p>
         <h2>Your next bite<br>is <em>in Kirkwall.</em></h2>
-        <p>Questions about the menu, today's availability or collection? Give the team a call before travelling.</p>
+        <p>Questions about the menu, today's availability or collection? Call ahead before travelling, or get directions below.</p>
+
         <div class="visit-buttons">
-          <a class="button button-dark" href="tel:+441856878857">Call the restaurant</a>
-          <a class="button button-light" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Happy+Haddock%2C+65+Junction+Road%2C+Kirkwall+KW15+1AX%2C+United+Kingdom">Get directions ↗</a>
+          <a class="btn btn-dark" href="tel:+441856878857">Call 01856 878857</a>
+          <a class="btn btn-light" target="_blank" rel="noopener" href="https://maps.app.goo.gl/R7PkTmNNSYV9wLNB9">Open in Google Maps ↗</a>
+        </div>
+
+        <div class="map-embed">
+          <iframe
+            title="Map showing Happy Haddock, 65 Junction Road, Kirkwall"
+            src="https://www.google.com/maps?q=Happy+Haddock,+65+Junction+Road,+Kirkwall+KW15+1AX&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
         </div>
       </div>
+
       <div class="visit-details">
         <div class="detail-block">
           <span class="detail-icon" aria-hidden="true">⌖</span>
-          <div><small>ADDRESS</small><b>65 Junction Road<br>Kirkwall, KW15 1AX<br>United Kingdom</b></div>
+          <div>
+            <small>ADDRESS</small>
+            <b>65 Junction Road<br>Kirkwall, KW15 1AX<br>United Kingdom</b>
+          </div>
         </div>
+
         <div class="detail-block">
           <span class="detail-icon" aria-hidden="true">☎</span>
-          <div><small>PHONE</small><b><a href="tel:+441856878857">+44 1856 878857</a></b></div>
+          <div>
+            <small>PHONE</small>
+            <b><a href="tel:+441856878857">+44 1856 878857</a></b>
+          </div>
         </div>
+
         <div class="detail-block">
           <span class="detail-icon" aria-hidden="true">◷</span>
           <div>
             <small>OPENING HOURS</small>
-            <div class="hours" id="hoursList">
-              <p><b>Monday–Thursday</b><span>11:30–14:00<br>16:00–21:30</span></p>
-              <p><b>Friday–Saturday</b><span>11:30–21:30</span></p>
-              <p><b>Sunday</b><span>15:30–21:30</span></p>
-            </div>
-            <small class="hours-warning">Holiday hours may differ; confirm before visiting.</small>
-          </div>
-        </div>
-        <div class="detail-block">
-          <span class="detail-icon" aria-hidden="true">f</span>
-          <div><small>FOLLOW ALONG</small><b><a href="https://m.facebook.com/TheHappyHaddock/" target="_blank" rel="noopener">Happy Haddock on Facebook ↗</a></b></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="section-wrap">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow dark-eyebrow">GET IN TOUCH</p>
-            <h2>Send a <em>message.</em></h2>
-          </div>
-          <p>Questions about a large order, allergies or opening times? Send a message and the team will get back to you.</p>
-        </div>
-
-        <!-- Replace action with your Formspree / Netlify Forms endpoint -->
-        <form class="contact-form" id="contactForm" method="POST" action="https://formspree.io/f/YOUR_FORM_ID" novalidate>
-          <div class="form-row">
-            <label for="name">Name</label>
-            <input id="name" name="name" type="text" required autocomplete="name">
-          </div>
-          <div class="form-row">
-            <label for="email">Email</label>
-            <input id="email" name="email" type="email" required autocomplete="email">
-          </div>
-          <div class="form-row">
-            <label for="phone">Phone (optional)</label>
-            <input id="phone" name="phone" type="tel" autocomplete="tel">
-          </div>
-          <div class="form-row form-row-full">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" required></textarea>
-          </div>
-          <button class="button button-dark" type="submit">Send message</button>
-          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <a class="brand footer-brand" href="#home">
-      <span class="brand-mark" aria-hidden="true">H</span>
-      <span>HAPPY <b>HADDOCK</b><small>FISH • CHIPS • GOOD TIMES</small></span>
-    </a>
-    <p>65 Junction Road, Kirkwall · <a href="tel:+441856878857">01856 878857</a></p>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Happy Haddock.</span>
-      <span class="footer-links">
-        <a href="privacy.html">Privacy</a> ·
-        <a href="cookies.html">Cookies</a> ·
-        <a href="#home">Back to top ↑</a>
-      </span>
-    </div>
-  </footer>
-
-  <!-- Sticky mobile call/order bar -->
-  <div class="sticky-cta" aria-label="Quick actions">
-    <a href="tel:+441856878857" class="sticky-call">☎ Call to order</a>
-    <a href="https://www.google.com/maps/search/?api=1&query=Happy+Haddock%2C+65+Junction+Road%2C+Kirkwall+KW15+1AX" target="_blank" rel="noopener" class="sticky-directions">Directions ↗</a>
-  </div>
-
-  <script src="script.js"></script>
-</body>
-</html>
+            <div class="hours" id="hoursList"></div>
+            <small class="hours-warning">Hours from the Google Map
